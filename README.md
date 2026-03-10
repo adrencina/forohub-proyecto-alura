@@ -57,4 +57,4 @@ Utilice el endpoint `POST /login` con estas credenciales para obtener su Token J
 ## Autor
 **Encina Adrián**  
 *Desarrollador de Software*  
-[LinkedIn](https://www.linkedin.com/in/adrencina) | [GitHub](https://github.com/adrencina)
+[LinkedIn](https://www.linkedin.com/in/adrian-encina-android/) | [GitHub](https://github.com/adrencina)
